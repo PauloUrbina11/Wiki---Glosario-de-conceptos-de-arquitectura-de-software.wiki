@@ -19,6 +19,10 @@ Desventajas:
 Ejemplo:
 Frameworks web como Ruby on Rails, Django y ASP.NET MVC implementan este patrón.
 
+Ejemplo practico:
+El modelo gestiona los datos, la vista muestra la información, y el controlador coordina la interacción entre el modelo y la vista.
+![image](https://github.com/user-attachments/assets/080c809d-39be-41e3-8cf9-a5f8ffbe8eb6)
+
 Referencia:
 Fowler, M. (2003). Patterns of Enterprise Application Architecture. Addison-Wesley.
 
