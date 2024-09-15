@@ -72,6 +72,10 @@ Desventajas:
 Ejemplo:
 Sistemas de procesamiento de datos como compilers o sistemas de procesamiento de flujo de datos.
 
+Ejemplo practico: Los datos pasan por una serie de transformaciones secuenciales aplicadas por diferentes filtros.
+
+![image](https://github.com/user-attachments/assets/22e0141c-9066-400a-a3d9-353b7f15c165)
+
 Referencia: 
 Buschmann, F., Meunier, R., Rohnert, H., Sommerlad, P., & Stal, M. (1996). Pattern-Oriented Software Architecture, Volume 1: A System of Patterns. John Wiley & Sons. 
 
@@ -94,6 +98,10 @@ Desventajas:
 Ejemplo:
 Amazon, Netflix y Spotify aplican microservicios para realizar escalabilidad y flexibilidad a sus plataformas.
 
+Ejemplo practico: Servicios independientes que realizan tareas específicas y se comunican entre ellos para formar un sistema completo.
+
+![image](https://github.com/user-attachments/assets/7a66c31c-e595-4be8-ad8b-051e5643a477)
+
 Referencia:
 Newman, S. (2021). Building Microservices: Designing Fine-grained Systems (2nd ed.). O'Reilly Media. 
 
@@ -115,6 +123,10 @@ Desventajas:
 
 Ejemplo: 
 Un sistema web en el cual el navegador (cliente) establece comunicación con un servidor que provee los datos y recursos requeridos. 
+
+Ejemplo practico: El cliente hace una solicitud al servidor, que procesa la solicitud y devuelve una respuesta.
+
+![image](https://github.com/user-attachments/assets/452c151c-1ab3-4ced-8515-89a10c9bf149)
 
 Referencia: 
 Tanenbaum, A. S., & Van Steen, M. (2017). Distributed Systems: Principles and Paradigms (2nd ed.). Pearson. 
