@@ -46,6 +46,10 @@ Desventajas:
 Ejemplo:
 Un sistema de gestión empresarial en el que se distribuyen las responsabilidades por capas de presentación, lógica de negocio y acceso a datos.
 
+Ejemplo practico: Las capas (datos, negocio y presentación) están bien definidas y cada una tiene una responsabilidad específica.
+
+![image](https://github.com/user-attachments/assets/3d560190-3763-45d1-8af4-0f6152184ce5)
+
 Referencia: 
 Bass, L., Clements, P., & Kazman, R. (2012). Software Architecture in Practice (3rd ed.). Addison-Wesley.
 
